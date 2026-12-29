@@ -43,7 +43,7 @@ The goal is to build a practical data pipeline around Zomato-style food delivery
 
 The diagram below shows the implemented no-S3 ingestion approach, including direct local-file upload to Snowflake, dbt transformations, Airflow orchestration, and the analytics/AI consumption layer.
 
-![Zomato end-to-end data engineering architecture](docs/zomato-architecture.png)
+![Zomato end-to-end data engineering architecture](zomato-architecture.png)
 
 ### Snowflake data layers
 
